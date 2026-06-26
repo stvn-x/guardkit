@@ -1,0 +1,67 @@
+{
+  "name": "@stvn-x/guardkit",
+  "version": "0.1.0",
+  "description": "Type-safe RBAC + ABAC permission toolkit with dynamic conditions, autocompletion, and React bindings.",
+  "keywords": [
+    "rbac",
+    "abac",
+    "authorization",
+    "permissions",
+    "access-control",
+    "react",
+    "typescript",
+    "type-safe"
+  ],
+  "license": "MIT",
+  "author": "stvn-x",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stvn-x/guardkit.git"
+  },
+  "homepage": "https://github.com/stvn-x/guardkit#readme",
+  "bugs": {
+    "url": "https://github.com/stvn-x/guardkit/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test:types": "tsc --noEmit -p tsconfig.test.json",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "react": "^18.3.0",
+    "rimraf": "^6.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

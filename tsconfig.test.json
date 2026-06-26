@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": ".",
+    "baseUrl": ".",
+    "declaration": false,
+    "declarationMap": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "paths": {
+      "@stvn-x/guardkit": ["./dist/index.d.ts"]
+    }
+  },
+  "include": ["tests"],
+  "exclude": ["node_modules"]
+}
